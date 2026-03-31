@@ -1,0 +1,10 @@
+# Environments
+.venv/
+env/
+venv/
+
+# PyInstaller garbage
+build/
+dist/
+*.spec
+__pycache__
